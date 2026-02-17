@@ -1,0 +1,152 @@
+{
+  "cesp_version": "1.0",
+  "name": "kaamelott",
+  "display_name": "Kaamelott",
+  "version": "1.0.0",
+  "author": {
+    "name": "gdarmont",
+    "github": "gdarmont"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "fr",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/theme.mp3",
+          "label": "Theme",
+          "sha256": "56d0a35e1b470d04200a542aebe13fd37a18dd3acb4a4014e3507ee85879e65f"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/cest-pas-faux.mp3",
+          "label": "C'est pas faux",
+          "sha256": "9a63af1557784bf795fbc646aa0a24bb165aee6fb1bf6e7082153065dfbc2feb"
+        },
+        {
+          "file": "sounds/ouais-cest-pas-faux.mp3",
+          "label": "Ouais c'est pas faux",
+          "sha256": "b7e7101ca29ef78e4c164b2870ac1aa24867ecb44d42954033f5136d1a536e7b"
+        },
+        {
+          "file": "sounds/dire.mp3",
+          "label": "Dire...",
+          "sha256": "f5e0c2f3684dd2e2a7343f23f8850877bc20f51eb39da939525f46315d7c16cb"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/bravo-arthour.mp3",
+          "label": "Bravo Arthour bravo !",
+          "sha256": "e66ff5ac2c8dc260ff5ab07d832957f34377b42aa21e1ff98f5d05af4ea577c2"
+        },
+        {
+          "file": "sounds/eh-toc.mp3",
+          "label": "Eh TOC !",
+          "sha256": "d0171b5e49ce2fafe4353c44e7558fe563d739e9c28559a961cbec851df246ad"
+        },
+        {
+          "file": "sounds/impressionnant.mp3",
+          "label": "Impressionnant !",
+          "sha256": "8db3fa2337fcea11c47a891f15f97f5c065aa05aa636c6303a52d498bb7b2ea7"
+        },
+        {
+          "file": "sounds/on-se-marre.mp3",
+          "label": "On se marre",
+          "sha256": "426766930dd497f569c10fade364066e7dc28348851938f3bb865e2723efeebb"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/cest-dla-merde.mp3",
+          "label": "C'est d'la merde",
+          "sha256": "f5e91c5504bc9cdbd598749f5ddbfb0e50c793bb5ba492bf67415e8e97de0217"
+        },
+        {
+          "file": "sounds/completement-con.mp3",
+          "label": "Vous etes completement con",
+          "sha256": "4f5874c2cc8b88b3fbf3c9b7fce96003d3da817159dd7d247104af219d99b222"
+        },
+        {
+          "file": "sounds/tous-ces-cons.mp3",
+          "label": "C'est qui tous ces cons",
+          "sha256": "1d7b247460037ba0d1abfa6a90ac73afda9df5f9df7456f5c6914c08d95e2e5f"
+        },
+        {
+          "file": "sounds/existence-merdique.mp3",
+          "label": "Existence merdique",
+          "sha256": "247a8a1f8c4eb5eb08a4b611ee41d5236e9ea7265f4bc1e15a5d16f9fddc5b6d"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/quest-ce-a-dire.mp3",
+          "label": "Qu'est-ce a dire que ceci ?",
+          "sha256": "0494dca3f76234222a7e1ecd438aa70d9088d98f7d992eeab4a1148d274c4620"
+        },
+        {
+          "file": "sounds/interprete.mp3",
+          "label": "Interprete ?",
+          "sha256": "d7baedb6c91e2a2125a89c2f0701f7d8f4c2b0ff40f0f1315609f12b837e7025"
+        },
+        {
+          "file": "sounds/on-en-a-gros.mp3",
+          "label": "On en a gros !",
+          "sha256": "c976e8bbeef84ac993f8ff3bce3ddf2b221ccd55d518d422179030e5df393352"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/chagrin.mp3",
+          "label": "Chagrin",
+          "sha256": "ec6fd01ee1e22fc4a0a1a784278aad43c68bd290751a320f713f0f7c6dc6867f"
+        },
+        {
+          "file": "sounds/grand-spectacle.mp3",
+          "label": "Grand spectacle de la souffrance",
+          "sha256": "8659d2d97780289f3ea8d4a801310b7c0b544576266c1d5cfdf5255f6195f920"
+        },
+        {
+          "file": "sounds/rien.mp3",
+          "label": "Rien",
+          "sha256": "8c7061a06e6f819f571bcf71b7722d4cc3b6637be08f2c7eb4b4fdee35c82f49"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/faut-pas-deconner.mp3",
+          "label": "Faut pas deconner",
+          "sha256": "0d3ee0ddef9883b52a8f418940f8f0accef0be3ff246f1a8865ee473bcac7814"
+        },
+        {
+          "file": "sounds/systematiquement-debile.mp3",
+          "label": "C'est systematiquement debile",
+          "sha256": "dc27e144a28d357ad04e6c45e57ed4da0b20cbb9ec98973a77179c34678c21b9"
+        },
+        {
+          "file": "sounds/un-peu-con-lui.mp3",
+          "label": "Un peu con lui",
+          "sha256": "bd0ca9f58fb9e127c4cad8950c5198b2029c4eb7c016caebb12583fc76e20328"
+        },
+        {
+          "file": "sounds/cassez-vous.mp3",
+          "label": "Cassez-vous",
+          "sha256": "0eeff85d42b323bfcc7e1e78ed3e64abe0b5569542a2009980332f9a810e033c"
+        }
+      ]
+    }
+  }
+}
